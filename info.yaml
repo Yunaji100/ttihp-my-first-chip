@@ -15,7 +15,6 @@ project:
     - "src/project.v"
 
   pinout:
-    # Inputs
     ui[0]: ""
     ui[1]: ""
     ui[2]: ""
@@ -25,7 +24,6 @@ project:
     ui[6]: ""
     ui[7]: ""
 
-    # Outputs
     uo[0]: "Blink LED"
     uo[1]: ""
     uo[2]: ""
@@ -35,7 +33,6 @@ project:
     uo[6]: ""
     uo[7]: ""
 
-    # Bidirectional pins
     uio[0]: ""
     uio[1]: ""
     uio[2]: ""
